@@ -1,26 +1,82 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+    /* Colors */
+  --background: #FFFBF0;
+  --text-primary: #061332;
+  --text-secondary: #FFFBF0;
+  --accent-one:  #CBDE6C;
+  --accent-two: #214821;
+  --accent-three: #114D91;
+
+  /* Font sizes */
+  --step-0: clamp(1rem, 0.9957rem + 0.1784vw, 1.125rem);
+  --step-1: clamp(1.2rem, 1.1928rem + 0.2944vw, 1.4063rem);
+  --step-2: clamp(1.44rem, 1.4289rem + 0.4536vw, 1.7578rem);
+  --step-3: clamp(1.728rem, 1.7117rem + 0.6698vw, 2.1973rem);
+  --step-4: clamp(2.0736rem, 2.0502rem + 0.9605vw, 2.7466rem);
+
+  /* Spacing */
+  --space-xs: clamp(0.5rem, 0.468rem + 0.1304vw, 0.5625rem);
+  --space-s: clamp(1rem, 0.936rem + 0.2608vw, 1.125rem);
+  --space-m: clamp(1.5rem, 1.4039rem + 0.3911vw, 1.6875rem);
+  --space-l: clamp(2rem, 1.8719rem + 0.5215vw, 2.25rem);
+  --space-xl: clamp(3rem, 2.8079rem + 0.7823vw, 3.375rem);
+  --space-2xl: clamp(4rem, 3.7438rem + 1.043vw, 4.5rem);
+  --space-3xl: clamp(6rem, 5.6157rem + 1.5645vw, 6.75rem);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
 
 body {
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text-primary);
+  
+  margin: 0 auto;
 }
+
+main {
+  display: grid;
+  grid-template-columns: 1fr minmax(300px, 1160px) 1fr;
+  background-color: var(--background);
+
+  >*{
+    grid-column: 2;
+  }
+  .full-width {
+    grid-column: 1 / -1;
+  }
+}
+h2, h3, h4, h5, h6, p, li, a {
+  font-family: var(--font-montserrat);
+  margin: 0;
+  padding: 0;
+}
+h1 {
+  font-family: var(--font-kameron);
+  font-size: var(--step-4);
+  
+}
+h2 {
+  font-size: var(--step-2);
+  
+}
+h3 {
+  font-size: var(--step-1);
+
+}
+
+p,
+li {
+	font-size: var(--step-0);
+}
+
+.kameron-font {
+  font-family: var(--font-kameron);
+}
+
+ .kameron-font h2 {
+    font-size: var(--step-3);
+  }
+  .kameron-font h3 {
+    font-size: var(--step-2);
+  }
