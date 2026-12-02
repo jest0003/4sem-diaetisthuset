@@ -1,5 +1,7 @@
 import Image from "next/image";
 import PrimaryButton from "@/components/buttons/PrimaryBtn";
+import SecondaryButton from "@/components/buttons/SecondaryBtn";
+import AppleCard from "@/components/cards/AppleCard";
 
 export default function Home() {
   return (
@@ -13,6 +15,13 @@ export default function Home() {
         <p className="italic">Eyebrow</p>
         <p>Normal brødtekst</p>
         <p className="font-semibold">font-semibold</p>
+
+<SecondaryButton BtnText="Knap Test" href="/"/>
+
+<AppleCard h3text="Overskrift" litextOne="Vægttabsmedicin er receptpligtig og ordineres af en læge" litextTwo="Den kan regulere appetitten, øge mæthedsfornemmelsen og reducere sulten"
+litextThree="Flere præparater efterligner kroppens eget mæthedshormon GLP-1" litextFour="Kan fås i injektion og pille form"
+litextFive="Medicinen bruges som et lægefagligt redsskab til at opnå vægttab, men skal ikke erstattes sund kost og fysisk aktivitet"
+/>
       </main>
 );
 }

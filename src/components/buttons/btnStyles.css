@@ -24,3 +24,25 @@ padding: var(--space-s);
     color: var(--accent-three);
     border: solid 2px;
 }
+
+/* SECONDARY BUTTON */
+.secondary-btn {
+    background-image: url(/bonneBtn.svg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: fit-content;
+    justify-content: center;
+    align-items: center;
+
+    padding: var(--space-s);
+    padding-block: var(--space-xs);
+
+    transition: all 0.3s ease;
+}
+
+.secondary-btn:hover {
+    background-image: none;
+    background-color: var(--accent-one);
+    border-radius: 24px;
+}
