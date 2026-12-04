@@ -34,18 +34,29 @@ right: 0px;
 top: 24px;
 }
 
-.blue-apple-card {
+.blue-apple-card, .blue-apple-button-card {
     position: relative;
     background-color: var(--accent-three);
     border-radius: 24px;
     padding: var(--space-s);
     padding-block: var(--space-m);
     color: var(--text-secondary);
-    width: 470px;
+    width: 566px;
     min-height: 470px;
+    p {
+        margin-top: var(--space-s);
+    }
 }
 
-.blue-apple-card::after {
+.blue-apple-button-card {
+    width: 470px;
+    z-index: 1;
+    p {
+        margin-bottom: var(--space-l);
+    }
+}
+
+.blue-apple-card::after, .blue-apple-button-card::after {
 content: "";
 position: absolute;
 background-image: url(/Billedstil.png);
@@ -53,7 +64,8 @@ background-size: contain;
 background-repeat: no-repeat;
 transform: scaleX(-1);
 background-position: right;
-
+z-index: 0;
+ pointer-events: none;
 
 width: 400px;
 height: 450px;
@@ -62,8 +74,78 @@ left: 0px;
 top: 24px;
 }
 
+.split-card, .split-card-top {
+    position: relative;
+    width: 470px;
+
+}
+.split-card-top {
+    background-color: var(--accent-one);
+    height: 100px;
+    border-radius: 24px 24px 0 0;
+    display: grid;
+    grid-template-columns: minmax();
+    margin-top: var(--space-xl);
+}
+.split-card {
+    min-height: 350px;
+    background-color: var(--accent-two);
+    border-radius: 0 0 24px 24px;
+    color: var(--text-secondary);
+    padding: var(--space-s);
+    padding-block: var(--space-m);
+    p {
+        margin-bottom: var(--space-s);
+    }
+}
+
+.split-card-image {
+    position: absolute;
+
+    height: 140px;
+    width: auto;
+
+    object-fit: contain;
+
+    bottom: 0;
+   left: 36px;
+
+    z-index: 1;
+}
+
+.button-right {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: var(--space-s);
+}
+
+.simple-card-s {
+    background-color: var(--accent-one);
+    padding: var(--space-s);
+    padding-block: var(--space-s);
+    width: 275px;
+    border-radius: 24px;
+    h3 {
+        margin-bottom: var(--space-s);
+    }
+}
+
+.simple-card-l {
+    background-color: var(--accent-one);
+    padding: var(--space-s);
+    padding-block: var(--space-m);
+    width: 470px;
+    border-radius: 24px;
+    h3 {
+        margin-bottom: var(--space-s);
+    }
+    p {
+        margin-bottom: var(--space-xs);
+    }
+}
+
 @media (max-width: 768px) {
-    .apple-card {
+    .apple-card, .blue-apple-card, .blue-apple-button-card, .split-card, .split-card-top, .simple-card-l {
         width: 354px;
     }
 }
