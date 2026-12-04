@@ -33,3 +33,37 @@ height: 450px;
 right: 0px;
 top: 24px;
 }
+
+.blue-apple-card {
+    position: relative;
+    background-color: var(--accent-three);
+    border-radius: 24px;
+    padding: var(--space-s);
+    padding-block: var(--space-m);
+    color: var(--text-secondary);
+    width: 470px;
+    min-height: 470px;
+}
+
+.blue-apple-card::after {
+content: "";
+position: absolute;
+background-image: url(/Billedstil.png);
+background-size: contain;
+background-repeat: no-repeat;
+transform: scaleX(-1);
+background-position: right;
+
+
+width: 400px;
+height: 450px;
+
+left: 0px;
+top: 24px;
+}
+
+@media (max-width: 768px) {
+    .apple-card {
+        width: 354px;
+    }
+}
