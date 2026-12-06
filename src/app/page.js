@@ -8,6 +8,7 @@ import SplitCard from "@/components/cards/SplitColorCard";
 import SimpelCardS from "@/components/cards/SimpleS"
 import SimpleCardL from "@/components/cards/SimpleL";
 import StepByStep from "@/components/cards/StepByStep";
+import BMICalculator from "@/components/BMIcalculator/BMIcalculator";
 
 export default function Home() {
   return (
@@ -66,6 +67,8 @@ image="/kombiPic.png"
         h3text="Overskrift"
         cardtext="Vægttabsmedicin er receptpligtig og ordineres af en læge. Den kan regulere appetitten, øge mæthedsfornemmelsen og reducere sulten. Flere præparater efterligner kroppens eget mæthedshormon GLP-1. Kan fås i injektion og pille form. Medicinen bruges som et lægefagligt redsskab til at opnå vægttab, men skal ikke erstattes sund kost og fysisk aktivitet."
       />
+
+      <BMICalculator />
     </main>
   );
 }
