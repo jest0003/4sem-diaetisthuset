@@ -1,4 +1,4 @@
-import "./cardStyles.css"
+import "./cardStyles.css";
 
 export default function AppleCard ({h3text, litextOne, litextTwo, litextThree, litextFour, litextFive}) {
     return (

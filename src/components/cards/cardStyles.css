@@ -142,7 +142,34 @@ top: 24px;
     p {
         margin-bottom: var(--space-xs);
     }
+
 }
+
+.step-by-step {
+        position: relative;
+        background-color: var(--accent-one);
+    padding: var(--space-s);
+    padding-block: var(--space-s);
+    width: 373px;
+    border-radius: 24px;
+    div{
+        margin-bottom: var(--space-s);
+        h2 {
+            position: absolute;
+            color: var(--accent-three);
+            font-family: var(--font-kameron);
+            font-size: 48px;
+            top: 12px;
+        }
+    }
+    }
+
+    .step-by-step-image {
+
+    height: 48px;
+    width: auto;
+    margin-left: 36px;
+    }
 
 @media (max-width: 768px) {
     .apple-card, .blue-apple-card, .blue-apple-button-card, .split-card, .split-card-top, .simple-card-l {

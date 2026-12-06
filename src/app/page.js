@@ -7,6 +7,7 @@ import BlueAppleButtonCard from "@/components/cards/BlueAppleButtonCard";
 import SplitCard from "@/components/cards/SplitColorCard";
 import SimpelCardS from "@/components/cards/SimpleS"
 import SimpleCardL from "@/components/cards/SimpleL";
+import StepByStep from "@/components/cards/StepByStep";
 
 export default function Home() {
   return (
@@ -36,6 +37,8 @@ export default function Home() {
         BtnText="Knap Test"
         href="/"
       />
+
+      <StepByStep title="Titel" variant="one" cardtext="Flere præparater efterligner kroppens eget mæthedshormon GLP-1 Flere præparater efterligner kroppens eget mæthedshormon GLP-1 Flere præparater efterligner kroppens eget mæthedshormon GLP-1" />
 
       <SimpelCardS fattext="Overskrift" cardtext="Medicinsk vægttabsbehandling kombineret med et digitalt diætistforløb" />
 
