@@ -1,6 +1,7 @@
 import { Kameron, Montserrat } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/Footer";
+import NavBar from "@/components/NavBar";
 
 const kameron = Kameron({
 	variable: "--font-kameron",
@@ -21,6 +22,7 @@ export default function RootLayout({ children }) {
 	return (
 		<html lang="en" className={`${montserrat.variable} ${kameron.variable} h-full antialiased`}>
 			<body className="min-h-full">
+				<NavBar />
 				{children}
 				<Footer />
 			</body>
