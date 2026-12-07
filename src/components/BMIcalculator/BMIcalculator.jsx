@@ -16,7 +16,7 @@ export default function BMICalculator() {
     const heightInMeters = Number(height) / 100;
     const weightInKg = Number(weight);
 
-    // Tjek at begge værdier er gyldige
+    
     if (
       !height ||
       !weight ||
@@ -25,29 +25,29 @@ export default function BMICalculator() {
       heightInMeters <= 0 ||
       weightInKg <= 0
     ) {
-      setError("Indtast venligst en gyldig højde og vægt.");
+      setError("Indtast venligst både højde og vægt.");
       setResult(null);
       return;
     }
 
-    // Beregn BMI
+    
     const bmi = weightInKg / (heightInMeters * heightInMeters);
 
-    // Find BMI-kategori
+    
     let category = "";
 
     if (bmi < 18.5) {
-      category = "Undervægt";
+      category = "Undervægtig";
     } else if (bmi < 25) {
-      category = "Normalvægt";
+      category = "Normalvægtig";
     } else if (bmi < 30) {
-      category = "Overvægt";
+      category = "Overvægtig";
     } else if (bmi < 35) {
-      category = "Svær overvægt grad I";
+      category = "Svær overvægtig, grad I";
     } else if (bmi < 40) {
-      category = "Svær overvægt grad II";
+      category = "Svær overvægtig, grad II";
     } else {
-      category = "Svær overvægt grad III";
+      category = "Svær overvægtig, grad III";
     }
 
     setResult({
@@ -87,29 +87,30 @@ export default function BMICalculator() {
           />
         </div>
 
-        <SecondaryButton BtnText="Beregn BMI" type="submit"/>
+        <div className="m-auto"><SecondaryButton BtnText="Beregn BMI" type="submit"/></div>
 
       </form>
 
       {error && (
-        <p role="alert">{error}</p>
+        <p className="bmi-error" role="alert">{error}</p>
       )}
 
       {result && (
-        <div className="bmi-result" aria-live="polite">
+        <div className="bmi-result">
           <h3>Dit BMI-resultat</h3>
-
+        <div className="flex justify-between">
           <p>
             Dit BMI er:
-            <strong> {result.bmi}</strong>
-          </p>
-
+          </p> <p>{result.bmi}</p>
+</div>
+<div className="flex justify-between">
           <p>
-            Kategori:
-            <strong> {result.category}</strong>
-          </p>
+            Kategori:</p> <p>{result.category}</p>
+          </div>
         </div>
       )}
+
+      <p className="bmi-disclaimer">BMI er et vejledende måleredskab for voksne og kan ikke stå alene som vurdering af din sundhed.</p>
 
     </section>
   );
