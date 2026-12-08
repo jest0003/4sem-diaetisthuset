@@ -27,6 +27,7 @@ padding: var(--space-s);
 
 /* SECONDARY BUTTON */
 .secondary-btn {
+    display: inline-flex;
     background-image: url(/bonneBtn.svg);
     background-size: 100% 100%;
     background-repeat: no-repeat;
@@ -34,15 +35,18 @@ padding: var(--space-s);
     width: fit-content;
     justify-content: center;
     align-items: center;
+    color: var(--text-primary);
 
     padding: var(--space-s);
     padding-block: var(--space-xs);
+    
 
-    transition: all 0.3s ease;
+    /* transition: background-color 0.3s ease-in; */
 }
 
 .secondary-btn:hover {
     background-image: none;
     background-color: var(--accent-one);
     border-radius: 24px;
+    
 }
