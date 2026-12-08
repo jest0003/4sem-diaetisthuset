@@ -9,6 +9,8 @@ import SimpelCardS from "@/components/cards/SimpleS"
 import SimpleCardL from "@/components/cards/SimpleL";
 import StepByStep from "@/components/cards/StepByStep";
 import BMICalculator from "@/components/BMIcalculator/BMIcalculator";
+import ReviewCard from "@/components/cards/Review";
+import AppleLinkCard from "@/components/cards/AppleLink";
 
 export default function Home() {
   return (
@@ -39,8 +41,10 @@ export default function Home() {
         href="/"
       />
 
+      <ReviewCard title="Vægttab 17 kg - uden besvær" stars="3" cardtext="Er så glad og tilfreds. Vægttab på 17 kg på 8 måneder. Ingen bivirkninger, kun at jeg ikke tænker på mad hele tiden og er ikke sulten." user="Hanne"/>
       <StepByStep title="Titel" variant="one" cardtext="Flere præparater efterligner kroppens eget mæthedshormon GLP-1 Flere præparater efterligner kroppens eget mæthedshormon GLP-1 Flere præparater efterligner kroppens eget mæthedshormon GLP-1" />
-
+      <AppleLinkCard href="/" title="Forløb" cardtext="Dyk ned i vores univers og læs om de forskellige forløb vi tilbyder. Du kan også læse om potientielle bivirkninger, pris og generelle spørgsmål."/>
+      <AppleLinkCard href="/" imageFirst={false} title="Forløb" cardtext="Dyk ned i vores univers og læs om de forskellige forløb vi tilbyder. Du kan også læse om potientielle bivirkninger, pris og generelle spørgsmål."/>
       <SimpelCardS fattext="Overskrift" cardtext="Medicinsk vægttabsbehandling kombineret med et digitalt diætistforløb" />
 
       <SimpleCardL h3text="Pille hver dag" cardtext="Pillen er et godt alternativ, hvis tanken om nåle fylder meget for dig. Den skal tages på tom mave efter mindst 8 timers faste med en lille slurk vand. Derefter skal du vente mindst 30 minutter med morgenmad, kaffe og anden medicin."

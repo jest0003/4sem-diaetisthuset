@@ -171,8 +171,62 @@ top: 24px;
     margin-left: 36px;
     }
 
+    .review-card {
+        width: 274px;
+        height: 274px;
+        border-radius: 24px;
+        background-color: var(--background);
+        padding: var(--space-s);
+    padding-block: var(--space-s);
+p {
+        margin-bottom: var(--space-xs);
+    }
+    }
+
+    .review-stars {
+  display: flex;
+  gap: 3px;
+  margin-bottom: var(--space-xs);
+}
+    
+    
+    .small-text {
+        font-size: 14px;
+    }
+
+    .apple-link-card {
+        width: 470px;
+        gap: 20px;
+        img {
+            fill: var(--accent-two);
+        }
+    }
+    .apple-icon {
+        height: auto;
+        width: 178px;
+        flex-shrink: 0;
+
+        mask-image: url("/Apple.svg");
+        mask-repeat: no-repeat;
+        mask-position: center;
+        mask-size: contain;
+
+        background-color: var(--accent-two);
+    }
+
+    .svg-apple {
+        fill: var(--accent-two);
+    }
+    .apple-link-card:hover .apple-icon {
+        background-color: var(--accent-one);
+    }
+
 @media (max-width: 768px) {
-    .apple-card, .blue-apple-card, .blue-apple-button-card, .split-card, .split-card-top, .simple-card-l {
+    .apple-card, .blue-apple-card, .blue-apple-button-card, .split-card, .split-card-top, .simple-card-l, .apple-link-card {
         width: 354px;
+    }
+
+    .apple-icon {
+        width: 124px;
     }
 }
