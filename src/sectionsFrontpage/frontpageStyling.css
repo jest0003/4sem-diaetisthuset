@@ -2,19 +2,43 @@
     background-color: var(--accent-one);
 }
 
-@media (min-width: 768px) {
+.spacing {
+    margin-top: var(--space-xs);
+    >* {
+        margin-bottom: var(--space-s);
+    }
+    p {
+        max-width: 470px;
+    }
+}
+
 .side-effects {
-    display: grid;
-    grid-template-columns: max(470px) max(470px);
-    gap: 216;
-    div {
+ div {
         >* {
             margin-bottom: var(--space-s);
         }
     }
     img {
+        width: 300px;
+        height: auto;
+        margin: 0 auto;
+    }
+}
+
+@media (min-width: 768px) {
+.side-effects {
+    display: grid;
+    grid-template-columns: max(470px) max(470px);
+    gap: 216;
+    img {
         height: 468px; 
       width: auto;
     }
+}
+.grid-1-1 {
+    display: grid;
+    grid-template-columns: minmax(364px, 570px) minmax(364px, 570px);
+    gap: 20;
+
 }
 }
