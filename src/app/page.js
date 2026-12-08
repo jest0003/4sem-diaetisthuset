@@ -11,6 +11,7 @@ import StepByStep from "@/components/cards/StepByStep";
 import BMICalculator from "@/components/BMIcalculator/BMIcalculator";
 import ReviewCard from "@/components/cards/Review";
 import AppleLinkCard from "@/components/cards/AppleLink";
+import SideEffects from "@/sectionsFrontpage/sideeffects";
 
 export default function Home() {
   return (
@@ -29,6 +30,8 @@ export default function Home() {
         BtnText="Knap Test"
         href="/"
       />
+
+      <SideEffects />
 
       <p className="italic">Eyebrow</p>
       <p>Normal brødtekst</p>

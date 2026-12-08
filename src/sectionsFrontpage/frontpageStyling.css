@@ -1,0 +1,20 @@
+  .accent-one-bg {
+    background-color: var(--accent-one);
+}
+
+@media (min-width: 768px) {
+.side-effects {
+    display: grid;
+    grid-template-columns: max(470px) max(470px);
+    gap: 216;
+    div {
+        >* {
+            margin-bottom: var(--space-s);
+        }
+    }
+    img {
+        height: 468px; 
+      width: auto;
+    }
+}
+}

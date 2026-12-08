@@ -44,8 +44,17 @@ main {
   }
   .full-width {
     grid-column: 1 / -1;
+    padding-block: var(--space-xl);
+    >* {
+       display: grid;
+  grid-template-columns: 1fr minmax(354px, 1160px) 1fr;
+  >* {
+    grid-column: 2;
+  }
+    }
   }
 }
+
 h2, h3, h4, h5, h6, p, li, a {
   font-family: var(--font-montserrat);
   margin: 0;
