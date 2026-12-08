@@ -12,6 +12,10 @@
     }
 }
 
+.grid-1-1 {
+    padding-block: var(--space-xl);
+}
+
 .side-effects {
  div {
         >* {
