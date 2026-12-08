@@ -2,6 +2,18 @@
     background-color: var(--accent-one);
 }
 
+.green-background-image {
+    position: relative;
+    max-width: 420px;
+    height: auto;
+    margin: 0 auto;
+    background-image: url(/IllustrationBackgroundGreen.svg);
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
+}
+
+
 .spacing {
     margin-top: var(--space-xs);
     >* {
@@ -14,6 +26,9 @@
 
 .grid-1-1 {
     padding-block: var(--space-xl);
+    h2 {
+        max-width: 550px;
+    }
 }
 
 .side-effects {

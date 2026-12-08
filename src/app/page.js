@@ -13,6 +13,7 @@ import ReviewCard from "@/components/cards/Review";
 import AppleLinkCard from "@/components/cards/AppleLink";
 import SideEffects from "@/sectionsFrontpage/sideeffects";
 import FPSectionTwo from "@/sectionsFrontpage/FPSectionTwo";
+import FPSectionOne from "@/sectionsFrontpage/FPSectionOne";
 
 export default function Home() {
   return (
@@ -31,6 +32,7 @@ export default function Home() {
         BtnText="Knap Test"
         href="/"
       />
+      <FPSectionOne />
       <FPSectionTwo/>
       <SideEffects />
 
