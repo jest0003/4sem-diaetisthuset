@@ -4,7 +4,7 @@ export default function FPSectionThree({
 
 }) {
   return (
-    <section className="grid-1-1">
+    <section className="grid-1-1 mblock">
         <div className="flex flex-col justify-center items-center">
         <img 
          src="/MilleKliniskDiatist.png"

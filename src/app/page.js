@@ -15,6 +15,7 @@ import SideEffects from "@/sectionsFrontpage/sideeffects";
 import FPSectionTwo from "@/sectionsFrontpage/FPSectionTwo";
 import FPSectionOne from "@/sectionsFrontpage/FPSectionOne";
 import FPSectionThree from "@/sectionsFrontpage/FPSectionThree";
+import FPSectionSeven from "@/sectionsFrontpage/FPSectionSeven";
 
 export default function Home() {
   return (
@@ -37,6 +38,8 @@ export default function Home() {
       <FPSectionTwo/>
       <FPSectionThree />
       <SideEffects />
+
+      <FPSectionSeven />
 
       <p className="italic">Eyebrow</p>
       <p>Normal brødtekst</p>

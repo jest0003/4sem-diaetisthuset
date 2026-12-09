@@ -4,7 +4,7 @@ export default function FPSectionOne({
 
 }) {
   return (
-    <section className="grid-1-1">
+    <section className="grid-1-1 mblock">
       <div className="spacing mt-xs">
         <h1>Vægttabsmedicin</h1>
         <h2>Få hjælp til dit vægttab med lægefaglig støtte</h2>

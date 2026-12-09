@@ -26,6 +26,10 @@
 .mt-xs {
     margin-top: var(--space-xs);
 }
+
+.mblock {
+    padding-block: var(--space-xl);
+}
 .spacing {
     >* {
         margin-bottom: var(--space-s);
@@ -33,10 +37,18 @@
     p {
         max-width: 470px;
     }
+     ul {
+        list-style: disc;
+        margin-left: var(--space-s);
+        margin-top: var(--space-s);
+        margin-right: var(--space-s);
+        li {
+            margin-bottom: var(--space-xs);
+        }
+    }
 }
 
 .grid-1-1 {
-    padding-block: var(--space-xl);
     h2 {
         max-width: 550px;
     }
