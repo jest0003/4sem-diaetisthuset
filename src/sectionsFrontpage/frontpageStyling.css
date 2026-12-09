@@ -42,9 +42,16 @@
         margin-left: var(--space-s);
         margin-top: var(--space-s);
         margin-right: var(--space-s);
+        max-width: 500px;
         li {
             margin-bottom: var(--space-xs);
         }
+    }
+}
+
+.spacing-2xl {
+    >* {
+        margin-bottom: var(--space-2xl);
     }
 }
 

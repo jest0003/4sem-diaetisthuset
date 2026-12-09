@@ -16,6 +16,7 @@ import FPSectionTwo from "@/sectionsFrontpage/FPSectionTwo";
 import FPSectionOne from "@/sectionsFrontpage/FPSectionOne";
 import FPSectionThree from "@/sectionsFrontpage/FPSectionThree";
 import FPSectionSeven from "@/sectionsFrontpage/FPSectionSeven";
+import FPSectionFour from "@/sectionsFrontpage/FPSectionFour";
 
 export default function Home() {
   return (
@@ -37,6 +38,7 @@ export default function Home() {
       <FPSectionOne />
       <FPSectionTwo/>
       <FPSectionThree />
+      <FPSectionFour />
       <SideEffects />
 
       <FPSectionSeven />
