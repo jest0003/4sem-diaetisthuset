@@ -1,0 +1,78 @@
+.mblock {
+    padding-block: var(--space-2xl);
+}
+
+.accent-three {
+    background-color: var(--accent-three);
+    >* {
+        color: var(--text-secondary);
+    }
+}
+
+.max-height-350 {
+    max-height: 350px;
+    width: auto;
+}
+
+.spacing {
+    h2 {
+        max-width: 700px;
+    }
+    >* {
+        margin-bottom: var(--space-s);
+    }
+    p {
+        max-width: 470px;
+    }
+     ul {
+        list-style: disc;
+        margin-left: var(--space-s);
+        margin-top: var(--space-s);
+        margin-right: var(--space-s);
+        max-width: 500px;
+        li {
+            margin-bottom: var(--space-xs);
+        }
+    }
+}
+
+.right {
+    position: absolute;
+    right: 0;
+    
+}
+
+.apple-label {
+    height: 160px;
+    width:193px;
+    position: absolute;
+    bottom: 0;
+    mask-image: url("/Apple.svg");
+        mask-repeat: no-repeat;
+        mask-position: center;
+        mask-size: contain;
+        background-color: var(--accent-one);
+        flex-shrink: 0;
+}
+
+.apple-label-text {
+    position: absolute;
+    bottom: 50px;
+    left: 16px;
+    max-width: 100px;
+    color: var(--text-primary);
+    text-align: center;
+}
+
+
+
+
+@media (min-width: 768px) {
+.grid-1-1 {
+    display: grid;
+    grid-template-columns: minmax(364px, 570px) minmax(364px, 570px);
+    gap: 20;
+
+}
+
+}

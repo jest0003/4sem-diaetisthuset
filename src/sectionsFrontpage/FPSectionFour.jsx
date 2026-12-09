@@ -8,7 +8,7 @@ export default function FPSectionFour({
    
     <section className="grid-1-1 mblock">
         <div className="spacing-2xl">
-            <AppleLinkCard title="Forløb" cardtext="Dyk ned i vores univers og læs om de forskellige forløb vi tilbyder. Du kan også læse om potientielle bivirkninger, pris og generelle spørgsmål." href="/" />
+            <AppleLinkCard title="Forløb" cardtext="Dyk ned i vores univers og læs om de forskellige forløb vi tilbyder. Du kan også læse om potientielle bivirkninger, pris og generelle spørgsmål." href="/forloeb" />
             <AppleLinkCard imageFirst={false} title="Pen eller Pille?" cardtext="Er du i tvivl om, du skal vælge pen eller pille? Læs om forskellene, og bliv klogere på, hvilken behandlingsform der passer bedst til dig." href="/" />
             
         </div>
