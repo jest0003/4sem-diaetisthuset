@@ -28,9 +28,12 @@
 }
 
 .mblock {
-    padding-block: var(--space-xl);
+    padding-block: var(--space-2xl);
 }
 .spacing {
+    h2 {
+        max-width: 700px;
+    }
     >* {
         margin-bottom: var(--space-s);
     }
@@ -47,6 +50,10 @@
             margin-bottom: var(--space-xs);
         }
     }
+}
+
+.spacing-block-m {
+margin: var(--space-m);
 }
 
 .spacing-2xl {
@@ -91,4 +98,7 @@
     gap: 20;
 
 }
+    .flex-big-screen {
+        display: flex;
+    }
 }
