@@ -5,7 +5,7 @@ export default function FPSectionThree({
 }) {
   return (
     <section className="grid-1-1">
-        <div>
+        <div className="flex flex-col justify-center items-center">
         <img 
          src="/MilleKliniskDiatist.png"
          alt="Portræt af Mille Stærh"

@@ -19,9 +19,8 @@
 
 .blue-background-image {
     background-image: url(/IllustrationBackgroundBlue.svg);
-    max-width: 495px;
-    min-width: 368px;
-    height: auto;
+    max-height: 425px;
+    width: auto;
 }
 
 .mt-xs {
