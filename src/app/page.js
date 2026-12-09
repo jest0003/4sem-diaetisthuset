@@ -18,7 +18,6 @@ import FPSectionOne from "@/sectionsFrontpage/FPSectionOne";
 export default function Home() {
   return (
     <main>
-      <h1>H1 test TEST</h1>
       <h2>
         H2 test TEST Montserrat g her er noget
         mere tekst for at sammenligne fonts
@@ -32,6 +31,7 @@ export default function Home() {
         BtnText="Knap Test"
         href="/"
       />
+      
       <FPSectionOne />
       <FPSectionTwo/>
       <SideEffects />

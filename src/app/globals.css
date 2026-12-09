@@ -63,6 +63,8 @@ h2, h3, h4, h5, h6, p, li, a {
 h1 {
   font-family: var(--font-kameron);
   font-size: var(--step-4);
+  margin: 0;
+  padding: 0;
   
 }
 h2 {
