@@ -5,7 +5,7 @@ export default function FPSectionOne({
 }) {
   return (
     <section className="grid-1-1">
-      <div className="spacing">
+      <div className="spacing mt-xs">
         <h1>Vægttabsmedicin</h1>
         <h2>Få hjælp til dit vægttab med lægefaglig støtte</h2>
         <p>Det kan være en stor beslutning at begynde på vægttabsmedicin. Måske har du allerede prøvet forskellige kostændringer, træningsformer og vægttabsforløb uden at opnå det ønskede resultat. Eller måske oplever du, at sult og appetit gør det svært at fastholde et vægttab.</p>

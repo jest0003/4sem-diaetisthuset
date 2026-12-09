@@ -14,6 +14,7 @@ import AppleLinkCard from "@/components/cards/AppleLink";
 import SideEffects from "@/sectionsFrontpage/sideeffects";
 import FPSectionTwo from "@/sectionsFrontpage/FPSectionTwo";
 import FPSectionOne from "@/sectionsFrontpage/FPSectionOne";
+import FPSectionThree from "@/sectionsFrontpage/FPSectionThree";
 
 export default function Home() {
   return (
@@ -34,6 +35,7 @@ export default function Home() {
       
       <FPSectionOne />
       <FPSectionTwo/>
+      <FPSectionThree />
       <SideEffects />
 
       <p className="italic">Eyebrow</p>

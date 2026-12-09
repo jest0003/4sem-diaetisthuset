@@ -2,20 +2,32 @@
     background-color: var(--accent-one);
 }
 
-.green-background-image {
+.green-background-image, .blue-background-image {
     position: relative;
-    max-width: 420px;
-    height: auto;
     margin: 0 auto;
-    background-image: url(/IllustrationBackgroundGreen.svg);
-background-size: contain;
-background-repeat: no-repeat;
-background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    flex-shrink: 0;
 }
 
+.green-background-image {
+    background-image: url(/IllustrationBackgroundGreen.svg);
+    max-width: 420px;
+    height: auto;
+}
 
-.spacing {
+.blue-background-image {
+    background-image: url(/IllustrationBackgroundBlue.svg);
+    max-width: 495px;
+    min-width: 368px;
+    height: auto;
+}
+
+.mt-xs {
     margin-top: var(--space-xs);
+}
+.spacing {
     >* {
         margin-bottom: var(--space-s);
     }
