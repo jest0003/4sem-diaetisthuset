@@ -13,12 +13,12 @@ const NavBar = () => {
 
 	return (
 		<header className="m-(--space-s) p-(--space-s) flex items-start">
-			<div className="flex flex-col sm:flex-row gap-(--space-m) items-center flex-wrap justify-between mr-(--space-m)">
+			<div className="flex flex-col sm:flex-row gap-(--space-m) flex-wrap justify-between mr-(--space-m)">
 				<Link href="/">
 					<Image src="/Logo.svg" width={226} height={54} alt="Logo: Diætisthuset" />
 				</Link>
 				<Link
-					className="flex items-center gap-(--space-xs) hover:underline decoration-(--text-primary)"
+					className="flex !mt-2 items-center gap-(--space-xs) hover:underline decoration-(--text-primary)"
 					href={"https://diaetisthuset.dk/"}
 				>
 					<p>Skift område</p>
@@ -35,14 +35,14 @@ const NavBar = () => {
 					{isOpen ? (
 						<Image src="/Close.svg" width={60} height={60} alt="Luk menu" />
 					) : (
-						<Image src="/Menu.svg" width={60} height={60} alt="Åbn menu" />
+						<Image src="/Menu-bg.svg" width={60} height={60} alt="Åbn menu" />
 					)}
 				</button>
 
 				<ul
 					popover="auto"
 					id="mobile-menu"
-					className="fixed top-0 right-0 left-auto m-0 h-dvh w-full max-w-[400px]  [&:popover-open]:flex flex-col gap-(--space-s) [&:popover-open]:bg-(--background) p-(--space-m) border-l-2 border-(--accent-three) justify-center"
+					className="fixed top-0 right-0 left-auto m-0 h-dvh w-full max-w-[300px]  [&:popover-open]:flex flex-col gap-(--space-s) [&:popover-open]:bg-(--background) p-(--space-m) border-l-2 border-(--accent-three) justify-center"
 				>
 					<button
 						popoverTarget="mobile-menu"
@@ -52,7 +52,7 @@ const NavBar = () => {
 						{isOpen ? (
 							<Image src="/Close.svg" width={60} height={60} alt="Luk menu" />
 						) : (
-							<Image src="/Menu.svg" width={60} height={60} alt="Åbn menu" />
+							<Image src="/Menu-bg.svg" width={60} height={60} alt="Åbn menu" />
 						)}
 					</button>
 					<li>
