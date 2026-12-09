@@ -5,7 +5,7 @@ export default function FPSectionTwo({
 
 }) {
   return (
-    <section className="grid-1-1">
+    <section className="grid-1-1 mblock">
       <div className="spacing mt-xs">
         <h2>Hvad er vægttabsmedicin?</h2>
         <p>Vægttabsmedicin er receptpligtig medicin, der påvirker kroppens naturlige regulering af appetit og mæthed. Medicinen kan blandt andet reducere sultfølelsen, øge mæthedsfornemmelsen og gøre det lettere at spise mindre.</p>

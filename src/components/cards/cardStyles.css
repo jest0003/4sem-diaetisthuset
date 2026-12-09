@@ -89,7 +89,7 @@ top: 24px;
     margin-top: var(--space-xl);
 }
 .split-card {
-    min-height: 350px;
+    min-height: 391px;
     background-color: var(--accent-two);
     border-radius: 0 0 24px 24px;
     color: var(--text-secondary);
@@ -115,9 +115,10 @@ top: 24px;
 }
 
 .button-right {
-    display: flex;
-    justify-content: flex-end;
+    position: absolute;
+    right: var(--space-s);
     margin-top: var(--space-s);
+    bottom: var(--space-s);
 }
 
 .simple-card-s {

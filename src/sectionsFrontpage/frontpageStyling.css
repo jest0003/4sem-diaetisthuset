@@ -19,25 +19,50 @@
 
 .blue-background-image {
     background-image: url(/IllustrationBackgroundBlue.svg);
-    max-width: 495px;
-    min-width: 368px;
-    height: auto;
+    max-height: 425px;
+    width: auto;
 }
 
 .mt-xs {
     margin-top: var(--space-xs);
 }
+
+.mblock {
+    padding-block: var(--space-2xl);
+}
 .spacing {
+    h2 {
+        max-width: 700px;
+    }
     >* {
         margin-bottom: var(--space-s);
     }
     p {
         max-width: 470px;
     }
+     ul {
+        list-style: disc;
+        margin-left: var(--space-s);
+        margin-top: var(--space-s);
+        margin-right: var(--space-s);
+        max-width: 500px;
+        li {
+            margin-bottom: var(--space-xs);
+        }
+    }
+}
+
+.spacing-block-m {
+margin: var(--space-m);
+}
+
+.spacing-2xl {
+    >* {
+        margin-bottom: var(--space-2xl);
+    }
 }
 
 .grid-1-1 {
-    padding-block: var(--space-xl);
     h2 {
         max-width: 550px;
     }
@@ -73,4 +98,7 @@
     gap: 20;
 
 }
+    .flex-big-screen {
+        display: flex;
+    }
 }
