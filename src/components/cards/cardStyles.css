@@ -125,8 +125,9 @@ top: 24px;
     background-color: var(--accent-one);
     padding: var(--space-s);
     padding-block: var(--space-s);
-    width: 275px;
+    max-width: 275px;
     border-radius: 24px;
+    z-index: 1;
     h3 {
         margin-bottom: var(--space-s);
     }
