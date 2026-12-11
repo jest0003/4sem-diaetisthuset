@@ -9,10 +9,12 @@ import KombiSectionSix from "@/sectionsForloeb/KombiSectionSix";
 import KombiSectionEight from "@/sectionsForloeb/KombiSectionEight";
 import KombiSectionNine from "@/sectionsForloeb/KombiSectionNine";
 import MVSectionOne from "@/sectionsForloeb/MVSectionOne";
+import ForloebSectionOne from "@/sectionsForloeb/ForloebSectionOne";
 
 export default function Home() {
     return (
 <main>
+    <ForloebSectionOne />
     <ForloebSectionTwo />
         <LoopDevider />
         <h2 className="kameron-font">Kombinations forløb</h2>

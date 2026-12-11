@@ -9,10 +9,21 @@
     }
 }
 
+.accent-one {
+    background-color: var(--accent-one);
+    
+}
+
+.maxheight-600 {
+    max-height: 700px;
+    width: auto;
+}
+
 .max-height-350 {
     max-height: 350px;
     width: auto;
 }
+
 
 .spacing {
     h2 {
