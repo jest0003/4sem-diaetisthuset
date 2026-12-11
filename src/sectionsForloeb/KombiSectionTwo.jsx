@@ -6,6 +6,7 @@ export default function KombiSectionTwo({
 }) {
   return (
     <article className="full-width accent-three">
+        
         <section className="spacing">
        
        <section className="grid-1-1">

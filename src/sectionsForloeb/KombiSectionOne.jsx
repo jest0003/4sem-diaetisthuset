@@ -7,11 +7,13 @@ export default function KombiSectionOne({
 }) {
   return (
     <article className="grid-1-1 mblock">
+      <section>
         <section className="spacing">
         <p className="italic !mb-0">Kombinationsforløbet</p>
         <h2>Få hjælp til vægttabet - og støtte til at holde fast </h2>
         <p>Vægttabsmedicin kan dæmpe appetitten og hjælpe dig med at spise mindre. Men medicinen lærer dig ikke, hvordan du får den rette næring, sammensætter dine måltider eller skaber gode vaner, der kan hjælpe dig med at fastholde dit vægttab, når den medicinske behandling justeres eller afsluttes. </p>
         <p>Derfor har vi sammensat ét forløb, hvor du får både medicinsk vægttabsbehandling og personlig vejledning fra din egen autoriserede kliniske diætist, så du kan opbygge nye kostvaner, der støtter dit vægttab på sigt.  </p>
+        </section>
         </section>
         <section className="step-wrapper">
             <img

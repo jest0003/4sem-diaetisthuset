@@ -9,6 +9,7 @@ export default function BlueAppleButtonCard({
   href,
 }) {
   return (
+    <article className="flex justify-center">
     <section className="blue-apple-button-card">
       <h3 className="kameron-font font-medium">
         {h3text}
@@ -17,5 +18,6 @@ export default function BlueAppleButtonCard({
       <p>{cardtext2}</p>
       <span className="button-right"><SecondaryButton BtnText={BtnText} href={href} /></span>
     </section>
+    </article>
   );
 }

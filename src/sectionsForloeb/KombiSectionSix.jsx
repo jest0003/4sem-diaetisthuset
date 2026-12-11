@@ -7,8 +7,8 @@ export default function KombiSectionSix({
 }) {
   return (
     <article className="mblock">
-        <section className="grid-1-1 spacing">
-            <div>
+        <section className="grid-1-1 spacing !mb-8">
+            <div className="spacing">
         <p className="italic !mb-0">Støtte, der følger din behandling</p>
         <h2>Sådan foregår det digitale diætistforløb</h2>
         <p>I kombinationsforløbet får du din egen kliniske diætist, som følger dig gennem Diætisthusets app i tre måneder sideløbende med din medicinske behandling. </p>

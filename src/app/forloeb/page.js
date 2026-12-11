@@ -6,6 +6,9 @@ import KombiSectionThree from "@/sectionsForloeb/KombiSectionThree";
 import KombiSectionFour from "@/sectionsForloeb/KombiSectionFour";
 import KombiSectionFive from "@/sectionsForloeb/KombiSectionFive";
 import KombiSectionSix from "@/sectionsForloeb/KombiSectionSix";
+import KombiSectionEight from "@/sectionsForloeb/KombiSectionEight";
+import KombiSectionNine from "@/sectionsForloeb/KombiSectionNine";
+import MVSectionOne from "@/sectionsForloeb/MVSectionOne";
 
 export default function Home() {
     return (
@@ -19,7 +22,12 @@ export default function Home() {
         <KombiSectionFour />
         <KombiSectionFive />
         <KombiSectionSix />
+
+        <KombiSectionEight />
+        <KombiSectionNine />
     <LoopDevider />
+    <h2 className="kameron-font">Medicinskvægttabs forløb</h2>
+    <MVSectionOne />
 </main>
 )
 }
