@@ -115,5 +115,8 @@ background-image: url(/IllustrationBackgroundGreen.svg);
     gap: 20;
 
 }
+.flex-big-screen {
+        display: flex;
+    }
 
 }

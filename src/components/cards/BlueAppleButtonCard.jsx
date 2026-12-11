@@ -4,6 +4,7 @@ import SecondaryButton from "../buttons/SecondaryBtn";
 export default function BlueAppleButtonCard({
   h3text,
   cardtext,
+  cardtext2,
   BtnText,
   href,
 }) {
@@ -13,6 +14,7 @@ export default function BlueAppleButtonCard({
         {h3text}
       </h3>
       <p>{cardtext}</p>
+      <p>{cardtext2}</p>
       <span className="button-right"><SecondaryButton BtnText={BtnText} href={href} /></span>
     </section>
   );
