@@ -13,8 +13,8 @@
 
 .green-background-image {
     background-image: url(/IllustrationBackgroundGreen.svg);
-    max-width: 420px;
-    height: auto;
+    max-height: 475px;
+    width: auto;
 }
 
 .blue-background-image {

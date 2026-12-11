@@ -83,6 +83,30 @@ width: 100%;
     z-index: 0;
 }
 
+.image-background-green, .image-background-blue {
+    display: block;
+    position: relative;
+    margin: 0 auto;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    flex-shrink: 0;
+}
+.image-background-green {
+background-image: url(/IllustrationBackgroundGreen.svg);
+    max-width: 530px;
+    height: auto;
+    margin-top: -12%;
+    img {
+        display: absolute;
+        display: block;
+        max-height: 75%;
+        width: auto;
+        margin: 0 auto;
+        margin-top: 12%;
+        
+    }
+}
 
 @media (min-width: 768px) {
 .grid-1-1 {
