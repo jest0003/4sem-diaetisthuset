@@ -10,6 +10,7 @@ import KombiSectionEight from "@/sectionsForloeb/KombiSectionEight";
 import KombiSectionNine from "@/sectionsForloeb/KombiSectionNine";
 import MVSectionOne from "@/sectionsForloeb/MVSectionOne";
 import ForloebSectionOne from "@/sectionsForloeb/ForloebSectionOne";
+import TrustPilot from "@/sectionsForloeb/TrustPilot";
 
 export default function Home() {
     return (
@@ -24,7 +25,7 @@ export default function Home() {
         <KombiSectionFour />
         <KombiSectionFive />
         <KombiSectionSix />
-
+        <TrustPilot />
         <KombiSectionEight />
         <KombiSectionNine />
     <LoopDevider />
