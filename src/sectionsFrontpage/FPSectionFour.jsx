@@ -13,7 +13,7 @@ export default function FPSectionFour({
             
         </div>
       <div className="spacing-2xl">
-        <AppleLinkCard title="Priser" cardtext="Få et overblik over priserne på vores forskellige vægttabsforløb, og læs mere om, hvad der er inkluderet i behandlingen." href="/"/>
+        <AppleLinkCard title="Priser" cardtext="Få et overblik over priserne på vores forskellige vægttabsforløb, og læs mere om, hvad der er inkluderet i behandlingen." href="/pris"/>
         <AppleLinkCard imageFirst={false} title="Bivirkninger" cardtext="Bliv klogere på de mulige bivirkninger ved medicinsk vægttab, hvad du kan opleve under behandlingen, og hvordan du skal forholde dig." href="/" />
         
          </div> 

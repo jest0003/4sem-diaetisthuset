@@ -22,19 +22,6 @@ import FPSectionSix from "@/sectionsFrontpage/FPSectionSix";
 export default function Home() {
   return (
     <main>
-      <h2>
-        H2 test TEST Montserrat g her er noget
-        mere tekst for at sammenligne fonts
-      </h2>
-      <h2 className="kameron-font">
-        H2 test TEST kameron g her er noget mere
-        tekst for at sammenligne fonts
-      </h2>
-
-      <PrimaryButton
-        BtnText="Knap Test"
-        href="/"
-      />
       
       <FPSectionOne />
       <FPSectionTwo/>
