@@ -15,10 +15,10 @@ import TrustPilot from "@/sectionsForloeb/TrustPilot";
 export default function Home() {
     return (
 <main>
-    <ForloebSectionOne />
-    <ForloebSectionTwo />
+    <ForloebSectionOne hrefKombi="#kombi" hrefMV="#medicinsk"/>
+    <ForloebSectionTwo hrefKombi="#kombi" hrefMV="#medicinsk" />
         <LoopDevider />
-        <h2 className="kameron-font">Kombinations forløb</h2>
+        <h2 id="kombi" className="kameron-font">Kombinations forløb</h2>
         <KombiSectionOne />
     <KombiSectionTwo />
         <KombiSectionThree />
@@ -29,7 +29,7 @@ export default function Home() {
         <KombiSectionEight />
         <KombiSectionNine />
     <LoopDevider />
-    <h2 className="kameron-font">Medicinskvægttabs forløb</h2>
+    <h2 id="medicinsk" className="kameron-font">Medicinskvægttabs forløb</h2>
     <MVSectionOne />
 </main>
 )

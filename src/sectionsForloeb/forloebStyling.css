@@ -134,6 +134,9 @@ background-image: url(/IllustrationBackgroundGreen.svg);
     gap: 32px;
     justify-content: center;
 }
+html {
+    scroll-behavior: smooth;
+}
 
 @media (max-width: 1170px) {
     .review-carousel {

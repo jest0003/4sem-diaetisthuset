@@ -39,9 +39,6 @@ padding: var(--space-s);
 
     padding: var(--space-s);
     padding-block: var(--space-xs);
-    
-
-    /* transition: background-color 0.3s ease-in; */
 }
 
 .secondary-btn:hover {

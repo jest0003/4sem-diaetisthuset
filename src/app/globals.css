@@ -26,6 +26,9 @@
   --space-3xl: clamp(6rem, 5.6157rem + 1.5645vw, 6.75rem);
 }
 
+html {
+    scroll-behavior: smooth;
+}
 
 body {
   background: var(--background);
@@ -41,15 +44,21 @@ main {
 
   >*{
     grid-column: 2;
+    margin-left: var(--space-s);
+    margin-right: var(--space-s);
   }
   .full-width {
     grid-column: 1 / -1;
     padding-block: var(--space-xl);
+    margin-left: 0;
+    margin-right: 0;
     >* {
        display: grid;
   grid-template-columns: 1fr minmax(354px, 1160px) 1fr;
   >* {
     grid-column: 2;
+    margin-left: var(--space-s);
+margin-right: var(--space-s);
   }
     }
   }
@@ -91,3 +100,10 @@ li {
   .kameron-font h3 {
     font-size: var(--step-2);
   }
+
+  @media (max-width: 769px) {
+.margin-sides {
+margin-left: var(--space-m);
+margin-right: var(--space-m);
+}
+}
