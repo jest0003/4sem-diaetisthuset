@@ -7,7 +7,7 @@ const PrisSectionOne = () => {
 
 			<div className="relative z-10">
 				<div className="grid grid-cols-1 md:grid-cols-2">
-					<div className="p-(--space-m) md:p-(--space-l)">
+					<div>
 						<h1>Priser over de forskellige forløb</h1>
 						<p>
 							Her kan du få et overblik over vores priser på medicinsk vægttab og de forskellige

@@ -7,6 +7,7 @@ export default function BluePrisCard({
 	cardtext3,
 	cardtext4,
 	cardtext5,
+	description1,
 	pris,
 	item1,
 	item2,
@@ -21,7 +22,10 @@ export default function BluePrisCard({
 	return (
 		<section className="blue-apple-card">
 			<h3 className="kameron-font font-medium">{h3text}</h3>
-			<p>{cardtext1}</p>
+			<div className="!mb-(--space-s)">
+				<p>{cardtext1}</p>
+				<p className="italic">{description1}</p>
+			</div>
 
 			<p>{cardtext2}</p>
 
@@ -44,7 +48,7 @@ export default function BluePrisCard({
 				{item9 && <li>{item9}</li>}
 			</ul>
 
-			<p className="font-bold">{pris}</p>
+			<p className="font-bold !mt-(--space-m)">{pris}</p>
 
 			{cardtext5 && (
 				<p>
