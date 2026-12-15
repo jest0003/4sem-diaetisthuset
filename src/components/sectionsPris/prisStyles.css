@@ -1,0 +1,87 @@
+.blue-apple-card {
+	position: relative;
+	background-color: var(--accent-three);
+	border-radius: 24px;
+	padding: var(--space-s);
+	padding-block: var(--space-m);
+	color: var(--text-secondary);
+	width: 566px;
+	min-height: 470px;
+	p {
+		margin-top: var(--space-s);
+	}
+}
+
+.blue-apple-card::after {
+	content: "";
+	position: absolute;
+	background-image: url(/Billedstil.png);
+	background-size: contain;
+	background-repeat: no-repeat;
+	transform: scaleX(-1);
+	background-position: right;
+	z-index: 0;
+	pointer-events: none;
+
+	width: 400px;
+	height: 450px;
+
+	left: 0px;
+	top: 24px;
+}
+
+@media (max-width: 768px) {
+	.blue-apple-card {
+		width: 354px;
+	}
+}
+
+/*  */
+
+.green-background-image {
+	position: relative;
+	margin: 0 auto;
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center;
+	flex-shrink: 0;
+}
+
+.green-background-image {
+	background-image: url(/IllustrationBackgroundGreen.svg);
+	max-width: 420px;
+	height: auto;
+}
+
+.mblock {
+	padding-block: var(--space-2xl);
+}
+.spacing {
+	h2 {
+		max-width: 700px;
+	}
+	> * {
+		margin-bottom: var(--space-s);
+	}
+	p {
+		max-width: 470px;
+	}
+	ul {
+		list-style: disc;
+		margin-left: var(--space-s);
+		margin-top: var(--space-s);
+		margin-right: var(--space-s);
+		max-width: 500px;
+		li {
+			margin-bottom: var(--space-xs);
+		}
+	}
+}
+
+@media (min-width: 768px) {
+	.grid-1-1 {
+		display: grid;
+		grid-template-columns: minmax(364px, 570px) minmax(364px, 570px);
+		gap: 20;
+	}
+}
