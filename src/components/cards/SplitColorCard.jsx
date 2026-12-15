@@ -11,7 +11,8 @@ BtnText,
   imageAlt
 }) {
   return (
-    <article>
+    <article className="flex justify-center">
+      <section>
         <section className="split-card-top">
         {image && (
           <img
@@ -28,6 +29,7 @@ BtnText,
       <p>{subtext}</p>
       <p>{cardtext}</p>
       <span className="button-right"><SecondaryButton BtnText={BtnText} href={href} /></span>
+    </section>
     </section>
     </article>
   );
