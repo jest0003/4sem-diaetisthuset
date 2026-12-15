@@ -5,8 +5,8 @@ export default function KombiSectionFive({
 
 }) {
   return (
-    <article className="grid-1-1 mblock ">
-        <section className="spacing">
+    <article className="grid-1-1 mblock">
+        <section className="spacing mb-(--space-m)">
             <p className="italic !mb-0">Professionel støtte under behandlingen </p>
             <h2>Har jeg brug for en diætist, når jeg er i medicinsk behandling?</h2>
             <p>Det er ikke et krav at have en diætist, når du er i behandling med vægttabsmedicin, men for mange kan det gøre en stor forskel. Vægttabsmedicinen hjælper med at regulere appetitten, så du spiser mindre, men den ændrer ikke på, hvordan du sammensætter dine måltider, så du får den rigtige næring, eller hvordan du håndterer hverdagen, når sulten kommer tilbage.</p>

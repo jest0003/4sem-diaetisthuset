@@ -13,7 +13,7 @@ export default function KombiSectionSix({
         <h2>Sådan foregår det digitale diætistforløb</h2>
         <p>I kombinationsforløbet får du din egen kliniske diætist, som følger dig gennem Diætisthusets app i tre måneder sideløbende med din medicinske behandling. </p>
         </div></section>
-        <section className="flex-big-screen gap-4">
+        <section className="flex-big-screen gap-4 spacing">
         <StepByStep variant="one"
         title="Vi tager udgangspunkt i dig og din behandling "
         cardtext="Når du starter, får du adgang til Diætisthusets app, hvor du booker en opstartssamtale på video med din diætist"

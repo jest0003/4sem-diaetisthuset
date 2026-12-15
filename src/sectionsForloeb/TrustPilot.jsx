@@ -11,6 +11,7 @@ export default function TrustPilot({
        <section className="flex justify-center mb-8">
         <h2 className="kameron-font">Det siger vores klienter</h2>
         </section>
+        <section>
         <div className="review-carousel">
         <ReviewCard title="Vægttab 17 kg – uden besvær."
         stars="5"
@@ -29,6 +30,7 @@ export default function TrustPilot({
         cardtext="Jeg har smidt 20 kg på 8 mdr. Vil helt klart anbefale dette til ALLE jeg kender, og ikke kender som godt kunne tænke sig at tabe sig."
         user="Linda Toustrup Dyhm"/>
         </div>
+        </section>
        </section>
     </article>
   );

@@ -8,7 +8,7 @@ export default function FPSectionSeven({
   return (
     <article className="mblock">
         <h2>Kan jeg få vægttabsmedicin?</h2>
-    <section className="grid-1-1 mt-xs">
+    <section className="grid-1-1 mt-xs spacing">
         <BMICalculator />
       <div className="spacing">
         <p>Vægttabsmedicin er receptpligtig medicin, som kun kan ordineres af en læge efter en individuel vurdering af dit BMI, din helbredstilstand og eventuelle følgesygdomme.</p>

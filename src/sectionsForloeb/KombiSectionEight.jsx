@@ -12,7 +12,7 @@ export default function KombiSectionEight({
             
         <h2>Sådan kommer du i gang</h2>
         </section>
-        <section className="flex-big-screen gap-4 mb-8">
+        <section className="flex-big-screen gap-4 mb-8 spacing">
         <StepByStep variant="one"
         title="Se om du er egnet"
         cardtext="Vælg kombinationsforløbet og følg flowet."

@@ -21,8 +21,8 @@
     }
 }
 
-.maxheight-600 {
-    max-height: 700px;
+    .maxheight-600 {
+    max-height: 550px;
     width: auto;
 }
 
@@ -34,7 +34,7 @@
 
 .spacing {
     h2 {
-        max-width: 700px;
+        max-width: 600px;
     }
     >* {
         margin-bottom: var(--space-s);
@@ -166,4 +166,8 @@ html {
         display: flex;
     }
 
+    .maxheight-600 {
+    max-height: 700px;
+    width: auto;
+    }
 }

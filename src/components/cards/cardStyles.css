@@ -8,6 +8,7 @@
     width: 470px;
     min-height: 470px;
     margin: 0 auto;
+    margin-bottom: var(--space-m);
     ul {
         list-style: disc;
         margin-left: var(--space-s);
@@ -224,7 +225,11 @@ p {
     .apple-link-card:hover .apple-icon {
         background-color: var(--accent-one);
     }
-
+@media (max-width: 950px) {
+    .apple-card, .split-card, .split-card-top {
+        width: 354px;
+    }
+}
 @media (max-width: 768px) {
     .apple-card, .blue-apple-card, .blue-apple-button-card, .split-card, .split-card-top, .simple-card-l, .apple-link-card {
         width: 354px;

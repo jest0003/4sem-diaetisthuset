@@ -5,7 +5,7 @@ export default function KombiSectionFour({
 
 }) {
   return (
-    <article className="grid-1-1 mblock ">
+    <article className="grid-1-1 mblock">
         <AppleCard h3text="Kost og ernæring under behandlingen" boldBeforeColon="true" litextOne="Protein og muskelmasse: Lær at sammensætte måltider med nok protein, så du bedre kan bevare din muskelmasse under vægttabet."
         litextTwo="Måltidsrytme og apetit: Find en rytme, hvor du får spist regelmæssigt og tilstrækkeligt, også på dage hvor sulten næsten ikke melder sig."
         litextThree="Næringsrig mad: Få idéer til måltider, der giver kroppen vitaminer, mineraler og væske, selvom portionerne er mindre"

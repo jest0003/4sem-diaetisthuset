@@ -1,5 +1,5 @@
 import "./forloebStyling.css";
-import "@/app/globals.css"
+
 import PrimaryButton from "@/components/buttons/PrimaryBtn";
 
 
@@ -12,7 +12,7 @@ hrefMV
         
         <section className="spacing">
        
-       <section className="grid-1-1 ">
+       <section className="grid-1-1 spacing">
         <div className="mb-12 spacing">
             <h1>Vores forløb</h1>
         <p>Diætisthuset tilbyder medicinsk vægttabsforløb, hvor du kan starte et medicinsk vægttab eller indgå i et kombinationsforløb med vores onlineklinik.</p>
