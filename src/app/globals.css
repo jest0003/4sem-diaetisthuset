@@ -110,7 +110,9 @@ li {
         .full-width {
             > * {
                 > * {
-                    justify-self: center;
+                    width: auto;
+                    min-width: 0;
+                    justify-self: stretch;
                 }
             }
         }

@@ -138,8 +138,37 @@ html {
     scroll-behavior: smooth;
 }
 
+.kombi-section-two {
+    
+    .spacing {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .grid-1-1 {
+        min-width: 0;
+        width: 90%;
+        box-sizing: border-box;
+
+        > * {
+            min-width: 0;
+        }
+    }
+
+    p {
+        overflow-wrap: break-word;
+    }
+    .right {
+        max-width: 100%;
+        object-fit: contain;
+    }
+}
+
 @media (max-width: 1170px) {
     .review-carousel {
+        width: 100%;
+        min-width: 0;
         justify-content: flex-start;
         overflow-x: auto;
         overflow-y: hidden;
