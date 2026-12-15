@@ -7,9 +7,6 @@
 	color: var(--text-secondary);
 	width: 566px;
 	min-height: 470px;
-	p {
-		margin-top: var(--space-s);
-	}
 }
 
 .blue-apple-card::after {
@@ -82,6 +79,6 @@
 	.grid-1-1 {
 		display: grid;
 		grid-template-columns: minmax(364px, 570px) minmax(364px, 570px);
-		gap: 20;
+		gap: 20px;
 	}
 }

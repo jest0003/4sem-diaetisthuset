@@ -66,6 +66,15 @@ const NavBar = () => {
 
 					<li>
 						<Link
+							href="/forloeb"
+							className="hover:underline decoration-(--text-primary) kameron-font text-[length:var(--step-2)] text-(--text-primary)"
+						>
+							Forløb
+						</Link>
+					</li>
+
+					<li>
+						<Link
 							href="/"
 							className="hover:underline decoration-(--text-primary) kameron-font text-[length:var(--step-2)] text-(--text-primary)"
 						>
@@ -84,7 +93,7 @@ const NavBar = () => {
 
 					<li>
 						<Link
-							href="/"
+							href="/pris"
 							className="hover:underline decoration-(--text-primary) kameron-font text-[length:var(--step-2)] text-(--text-primary)"
 						>
 							Pris

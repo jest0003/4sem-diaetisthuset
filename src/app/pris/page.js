@@ -1,7 +1,11 @@
-import Image from "next/image";
 import PrisSectionOne from "@/components/sectionsPris/PrisSectionOne";
 import PrisSectionTwo from "@/components/sectionsPris/PrisSectionTwo";
 import BluePrisCard from "@/components/sectionsPris/BluePrisCard";
+
+export const metadata = {
+	title: "Diætisthuset | Priser",
+	description: "Læs om vores priser vedr. medicinsk vægttabsforløb",
+};
 
 export default function Home() {
 	return (
@@ -14,7 +18,7 @@ export default function Home() {
 					Hos Diætisthuset kan du vælge mellem et almindeligt medicinsk vægttabsforløb og et kombinationsforløb med
 					personlig diætistvejledning.
 				</p>
-				<div className="flex justify-center flex-row flex-wrap gap-(--space-s) justify-between self-center my-(--space-l)">
+				<div className="flex flex-wrap sm:flex-nowrap justify-center gap-(--space-s) my-(--space-l)">
 					<BluePrisCard
 						h3text="Medicinsk vægttabsforløb"
 						cardtext1="Medicinsk vægttabsforløb"
@@ -31,7 +35,7 @@ export default function Home() {
 					<BluePrisCard
 						h3text="Kombinationsforløb"
 						cardtext1="Medicinsk vægttab + Diætistforløb"
-						cardtext2="Medicinsk vægttab og digitalt diætistforløb i én pakke."
+						description1="Medicinsk vægttab og digitalt diætistforløb i én pakke."
 						cardtext3="Medicinsk vægttab"
 						item1="Online opstartssamtale"
 						item2="Blodprøve"
