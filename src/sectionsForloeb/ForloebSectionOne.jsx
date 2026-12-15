@@ -18,7 +18,7 @@ hrefMV
         <p>Diætisthuset tilbyder medicinsk vægttabsforløb, hvor du kan starte et medicinsk vægttab eller indgå i et kombinationsforløb med vores onlineklinik.</p>
         <p>Læs mere her</p>
         <PrimaryButton href={hrefKombi} BtnText="Kombinationsforløb"/>
-        <PrimaryButton href={hrefMV} BtnText="Medicinskvaægttabs forløb"/>
+        <PrimaryButton href={hrefMV} BtnText="Medicinskvægttabs forløb"/>
         </div>
         <div className="flex relative min-h-85">
         <img
