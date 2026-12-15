@@ -154,7 +154,7 @@ top: 24px;
         background-color: var(--accent-one);
     padding: var(--space-s);
     padding-block: var(--space-s);
-    width: 373px;
+    max-width: 373px;
     border-radius: 24px;
     div{
         margin-bottom: var(--space-s);

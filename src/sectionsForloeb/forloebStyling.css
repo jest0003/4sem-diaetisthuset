@@ -158,8 +158,7 @@ html {
 .grid-1-1 {
     display: grid;
     grid-template-columns: minmax(364px, 570px) minmax(364px, 570px);
-    gap: 20;
-  
+  gap: 20px;
 
 }
 .flex-big-screen {
@@ -169,5 +168,12 @@ html {
     .maxheight-600 {
     max-height: 700px;
     width: auto;
+    }
+}
+@media (max-width: 767px) {
+    .flex-big-screen {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
 }
