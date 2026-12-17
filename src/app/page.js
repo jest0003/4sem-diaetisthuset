@@ -6,18 +6,21 @@ import FPSectionSeven from "@/sectionsFrontpage/FPSectionSeven";
 import FPSectionFour from "@/sectionsFrontpage/FPSectionFour";
 import FPSectionSix from "@/sectionsFrontpage/FPSectionSix";
 
-export default function Home() {
-  return (
-    <main>
-      
-      <FPSectionOne />
-      <FPSectionTwo />
-      <FPSectionThree />
-      <FPSectionFour />
-      <SideEffects />
-      <FPSectionSix href="/forloeb" />
-      <FPSectionSeven />
+export const metadata = {
+	title: "Medicinsk vægttab | Diætisthuset",
+	description: "Læs om vores medicinsk vægttabsforløb",
+};
 
-    </main>
-  );
+export default function Home() {
+	return (
+		<main>
+			<FPSectionOne />
+			<FPSectionTwo />
+			<FPSectionThree />
+			<FPSectionFour />
+			<SideEffects />
+			<FPSectionSix href="/forloeb" />
+			<FPSectionSeven />
+		</main>
+	);
 }

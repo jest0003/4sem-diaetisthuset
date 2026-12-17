@@ -1,27 +1,27 @@
 import "./forloebStyling.css";
 
+export default function MVSectionOne({}) {
+	return (
+		<article className="mblock grid-1-1">
+			<section className="spacing">
+				<p className="italic !mb-0">Medicinsk vægttabsforløbet</p>
+				<h2>En tryg start på dit vægttab</h2>
+				<p>
+					Et medicinsk vægttabsforløb kan hjælpe dig med at dæmpe appetitten og gøre det lettere at opnå et
+					vægttab. Men et godt behandlingsforløb handler også om at sikre, at du får den rette næring og skaber
+					gode kostvaner undervejs.
+				</p>
 
-export default function MVSectionOne({
-
-}) {
-  return (
-    <article className="mblock grid-1-1">
-        
-        <section className="spacing">
-            <p className="italic !mb-0">Eyebrow, medicinskvægttabs forløb</p>
-            <h2>TITEL TITEL TITEL</h2>
-            <p>Vægttabsmedicin kan dæmpe appetitten og hjælpe dig med at spise mindre. Men medicinen lærer dig ikke, hvordan du får den rette næring, sammensætter dine måltider eller skaber gode vaner, der kan hjælpe dig med at fastholde dit vægttab, når den medicinske behandling justeres eller afsluttes. </p>
-
-            <p>
-               Derfor har vi sammensat ét forløb, hvor du får både medicinsk vægttabsbehandling og personlig vejledning fra din egen autoriserede kliniske diætist, så du kan opbygge nye kostvaner, der støtter dit vægttab på sigt.  
-            </p>
-        </section>
-        <section className="image-background-blue">
-            <img
-    src="/InjectionPens.png"
-    alt="Illustration of a clipboard with a checked list."
-  />
-  </section>
-    </article>
-  );
+				<p>
+					Derfor tilbyder vi et medicinsk vægttabsforløb, hvor du får en online opstartssamtale, blodprøve og
+					recept på vægttabsmedicin, hvis du opfylder kriterierne. Undervejs følger vi løbende op på din
+					behandling, og du får en standardkostplan, der er tilpasset dig og dine behov under det medicinske
+					vægttab.
+				</p>
+			</section>
+			<section className="image-background-blue">
+				<img src="/InjectionPens.png" alt="Illustration af en skriveplade med en tjekliste." />
+			</section>
+		</article>
+	);
 }

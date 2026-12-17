@@ -27,7 +27,7 @@ const Footer = () => {
 				target="_blank"
 				className="order-3 md:col-start-1 md:row-start-3"
 			>
-				<Image src="/Trustpilot_Logo.svg" loading="lazy" width={164} height={46} alt="Trustpilot" />
+				<Image src="/Trustpilot_Logo.svg" loading="lazy" width={164} height={46} alt="Logo: Trustpilot" />
 			</a>
 
 			<section className="order-4 flex flex-col gap-(--space-s) md:flex-row md:justify-end md:col-start-2 md:row-start-2 md:row-span-2 md:flex-wrap">

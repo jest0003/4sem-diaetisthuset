@@ -3,8 +3,8 @@ import PrisSectionTwo from "@/components/sectionsPris/PrisSectionTwo";
 import BluePrisCard from "@/components/sectionsPris/BluePrisCard";
 
 export const metadata = {
-	title: "Diætisthuset | Priser",
-	description: "Læs om vores priser vedr. medicinsk vægttabsforløb",
+	title: "Priser | Diætisthuset medicinsk vægttab",
+	description: "Læs om vores forskellige forløb vedr. medicinsk vægttab",
 };
 
 export default function Home() {
