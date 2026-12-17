@@ -15,7 +15,7 @@ const NavBar = () => {
 		<header className="m-(--space-s) p-(--space-s) flex items-start">
 			<div className="flex flex-col sm:flex-row gap-(--space-m) flex-wrap justify-between mr-(--space-m)">
 				<Link href="/">
-					<Image src="/Logo.svg" width={226} height={54} alt="Logo: Diætisthuset" />
+					<Image src="/Logo.svg" width={226} height={54} loading="lazy" alt="Logo: Diætisthuset" />
 				</Link>
 				<Link
 					className="flex !mt-2 items-center gap-(--space-xs) hover:underline decoration-(--text-primary)"
@@ -33,9 +33,9 @@ const NavBar = () => {
 					className="cursor-pointer fixed top-6 right-6 z-1000"
 				>
 					{isOpen ? (
-						<Image src="/Close.svg" width={60} height={60} alt="Luk menu" />
+						<Image src="/Close.svg" loading="lazy" width={60} height={60} alt="Luk menu" />
 					) : (
-						<Image src="/Menu-bg.svg" width={60} height={60} alt="Åbn menu" />
+						<Image src="/Menu-bg.svg" loading="lazy" width={60} height={60} alt="Åbn menu" />
 					)}
 				</button>
 

@@ -16,6 +16,7 @@ BtnText,
         <section className="split-card-top">
         {image && (
           <img
+          loading="lazy"
             src={image}
             alt={imageAlt}
             className="split-card-image"

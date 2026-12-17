@@ -8,6 +8,7 @@ export default function KombiSectionThree({
     <article className="grid-1-1 mblock flex flex-col-reverse">
         <section className="image-background-green">
             <img
+            loading="lazy"
     src="/food-plate.png"
     alt="Plate of a vararity of healthy foods."
   />

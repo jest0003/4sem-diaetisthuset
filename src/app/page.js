@@ -1,16 +1,3 @@
-import Image from "next/image";
-import PrimaryButton from "@/components/buttons/PrimaryBtn";
-import SecondaryButton from "@/components/buttons/SecondaryBtn";
-import AppleCard from "@/components/cards/AppleCard";
-import BlueAppleCard from "@/components/cards/BlueAppleCard";
-import BlueAppleButtonCard from "@/components/cards/BlueAppleButtonCard";
-import SplitCard from "@/components/cards/SplitColorCard";
-import SimpelCardS from "@/components/cards/SimpleS"
-import SimpleCardL from "@/components/cards/SimpleL";
-import StepByStep from "@/components/cards/StepByStep";
-import BMICalculator from "@/components/BMIcalculator/BMIcalculator";
-import ReviewCard from "@/components/cards/Review";
-import AppleLinkCard from "@/components/cards/AppleLink";
 import SideEffects from "@/sectionsFrontpage/sideeffects";
 import FPSectionTwo from "@/sectionsFrontpage/FPSectionTwo";
 import FPSectionOne from "@/sectionsFrontpage/FPSectionOne";
@@ -24,11 +11,11 @@ export default function Home() {
     <main>
       
       <FPSectionOne />
-      <FPSectionTwo/>
+      <FPSectionTwo />
       <FPSectionThree />
       <FPSectionFour />
       <SideEffects />
-      <FPSectionSix href="/forloeb"/>
+      <FPSectionSix href="/forloeb" />
       <FPSectionSeven />
 
     </main>

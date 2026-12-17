@@ -22,6 +22,7 @@ hrefMV
         </div>
         <div className="flex relative min-h-85">
         <img
+        loading="lazy"
         src="/forloebHero.png"
         alt="Illustration af kettlebell, frugter, lommeregner samt vandflaske."
         className="right maxheight-600"/>

@@ -16,7 +16,12 @@ const montserrat = Montserrat({
 export const metadata = {
 	title: "Diætisthuset",
 	description: "Medicinsk vægttab",
+	robots: {
+    index: false,
+    follow: false,
+  },
 };
+
 
 export default function RootLayout({ children }) {
 	return (

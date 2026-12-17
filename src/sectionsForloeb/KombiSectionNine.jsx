@@ -19,6 +19,7 @@ export default function KombiSectionNine({
         </section>
         <section className="image-background-green">
             <img
+            loading="lazy"
     src="/clipboard.png"
     alt="Illustration of a clipboard with a checked list."
   />

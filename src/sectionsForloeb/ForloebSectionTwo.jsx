@@ -16,6 +16,7 @@ hrefMV
         cardtext="Kombinationsforløbet hos Diætisthuset består af et medicinsk vægttabsforløb og et digitalt diætistforløb på tre måneder, som kører sideløbende. Du får din egen autoriserede kliniske diætist, som hjælper dig med kost, måltidsrytme og vaner, mens du er i medicinsk behandling."
         BtnText="Læs mere" href={hrefKombi}
         image="/kombiPic.png"
+        
         imageAlt="Illustration af en terlerken med sund mad samt injektioner"/>
         <SplitCard h3text="Medicinsk vægttabsforløb"
         

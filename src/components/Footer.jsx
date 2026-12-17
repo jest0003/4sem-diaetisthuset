@@ -10,7 +10,7 @@ const Footer = () => {
 	return (
 		<footer className="m-(--space-s) p-(--space-s) flex flex-col gap-(--space-m) md:grid md:grid-cols-[auto_1fr] md:gap-x-(--space-l)">
 			<div className="order-1 md:col-start-1 md:row-start-1">
-				<Image src="/Logo.svg" width={226} height={54} alt="Logo: Diætisthuset" />
+				<Image src="/Logo.svg" loading="lazy" width={226} height={54} alt="Logo: Diætisthuset" />
 			</div>
 
 			<section className="order-2 flex flex-col md:col-start-1 md:row-start-2">
@@ -27,7 +27,7 @@ const Footer = () => {
 				target="_blank"
 				className="order-3 md:col-start-1 md:row-start-3"
 			>
-				<Image src="/Trustpilot_Logo.svg" width={164} height={46} alt="Trustpilot" />
+				<Image src="/Trustpilot_Logo.svg" loading="lazy" width={164} height={46} alt="Trustpilot" />
 			</a>
 
 			<section className="order-4 flex flex-col gap-(--space-s) md:flex-row md:justify-end md:col-start-2 md:row-start-2 md:row-span-2 md:flex-wrap">

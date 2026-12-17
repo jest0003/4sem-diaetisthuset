@@ -17,6 +17,7 @@ export default function KombiSectionTwo({
         </div>
         <div className="flex relative min-h-85">
         <img
+        loading="lazy"
         src="/MilleRound.png"
         alt="Potræt af Mille, klinisk diætist"
         className="max-height-350 right"/>
